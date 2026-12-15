@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suplementos Medellín | Proteínas, creatinas y más</title>
+  <meta name="description" content="Suplementos Medellín: proteínas, creatinas, pre-entrenos y vitaminas originales. Ofertas de la semana y pedidos por WhatsApp con envíos en Medellín y el Valle de Aburrá." />
+  <meta name="theme-color" content="#0b1b33" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="topbar__track" aria-live="off">
+      <span>🔥 Ofertas de la semana activas</span>
+      <span>✔ Productos 100% originales</span>
+      <span>🚚 Envíos en Medellín y el Valle de Aburrá</span>
+      <span>💬 Pedidos y asesoría por WhatsApp</span>
+    </div>
+  </div>
+
+  <!-- Encabezado -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="icon-btn header__menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <a href="#inicio" class="logo" aria-label="Suplementos Medellín, inicio">
+        <!-- Logotipo provisional: reemplazar por el logo oficial (assets/img/logo.*) -->
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3b82ff"/><stop offset="1" stop-color="#1747c9"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 2 43 13v22L24 46 5 35V13z" fill="url(#lg)"/>
+          <path d="M12 32 20 18l5 8 4-6 7 12z" fill="#fff" opacity=".95"/>
+          <circle cx="31" cy="14" r="3" fill="#bcd4ff"/>
+        </svg>
+        <span class="logo__text"><strong>SUPLEMENTOS</strong><span>MEDELLÍN</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#ofertas">Ofertas</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#por-que">¿Por qué nosotros?</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+
+      <div class="header__actions">
+        <label class="search" for="searchInput">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Buscar proteína, creatina…" autocomplete="off" />
+        </label>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil" hidden>
+      <a href="#ofertas">Ofertas de la semana</a>
+      <a href="#objetivos">Comprar por objetivo</a>
+      <a href="#catalogo">Catálogo completo</a>
+      <a href="#por-que">¿Por qué nosotros?</a>
+      <a href="#faq">Preguntas frecuentes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="orb orb--1"></span><span class="orb orb--2"></span>
+        <svg class="hero__mountains" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 220V140l120-60 110 70 140-110 160 120 120-80 150 90 170-130 150 100 120-50 100 40 100-30v120z" fill="currentColor"/></svg>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <span class="pill pill--glow">Oferta de la semana · termina en <b id="heroCountdown">--</b></span>
+          <h1>Tu rendimiento,<br /><span class="grad">sin atajos.</span></h1>
+          <p>Proteínas, creatinas, pre-entrenos y vitaminas 100% originales, con asesoría real y entrega en Medellín.</p>
+          <div class="hero__cta">
+            <a href="#ofertas" class="btn btn--primary">Ver ofertas</a>
+            <a href="#catalogo" class="btn btn--ghost">Explorar catálogo</a>
+          </div>
+          <ul class="hero__stats">
+            <li><b data-count="100">0</b><span>% originales</span></li>
+            <li><b data-count="24">0</b><span>h entrega local*</span></li>
+            <li><b data-count="7">0</b><span>días de asesoría</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="tilt" id="heroCard">
+            <img src="assets/img/oferta-creatina-platinum.jpg" alt="" width="900" height="1165" />
+            <div class="tilt__tag">
+              <small>Creatina Platinum 60 serv</small>
+              <strong>$119.000</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ofertas -->
+    <section class="section offers" id="ofertas">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Solo esta semana</span>
+          <h2>Ofertas de la semana</h2>
+          <p>Precios especiales por tiempo limitado. <strong>No incluyen envío.</strong></p>
+          <div class="countdown" id="countdown" aria-label="Tiempo restante de la oferta">
+            <div><b data-unit="d">00</b><span>días</span></div>
+            <div><b data-unit="h">00</b><span>horas</span></div>
+            <div><b data-unit="m">00</b><span>min</span></div>
+            <div><b data-unit="s">00</b><span>seg</span></div>
+          </div>
+        </header>
+        <div class="offers__grid" id="offersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Objetivos -->
+    <section class="section goals" id="objetivos">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Compra según tu meta</span>
+          <h2>¿Cuál es tu objetivo?</h2>
+        </header>
+        <div class="goals__grid" id="goalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="section catalog" id="catalogo">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <span class="eyebrow">Catálogo</span>
+            <h2>Todos los productos</h2>
+          </div>
+          <div class="catalog__tools">
+            <button class="btn btn--ghost btn--sm filters-toggle" id="filtersToggle" aria-controls="filters" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Filtros <span class="badge" id="filtersBadge" hidden>0</span>
+            </button>
+            <label class="select">
+              <span class="sr-only">Ordenar por</span>
+              <select id="sortSelect">
+                <option value="relevance">Más relevantes</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="discount">Mayor descuento</option>
+                <option value="name">Nombre A–Z</option>
+              </select>
+            </label>
+            <div class="view-toggle" role="group" aria-label="Vista">
+              <button class="is-active" data-view="grid" aria-label="Vista en cuadrícula" aria-pressed="true">▦</button>
+              <button data-view="list" aria-label="Vista en lista" aria-pressed="false">☰</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="chips" id="categoryChips" role="tablist" aria-label="Categorías"></div>
+
+        <div class="catalog__layout">
+          <aside class="filters" id="filters" aria-label="Filtros">
+            <div class="filters__head">
+              <h3>Filtrar</h3>
+              <button class="icon-btn filters__close" id="filtersClose" aria-label="Cerrar filtros">✕</button>
+            </div>
+
+            <fieldset class="filter">
+              <legend>Marca</legend>
+              <div id="brandFilters" class="filter__opts"></div>
+            </fieldset>
+
+            <fieldset class="filter">
+              <legend>Objetivo</legend>
+              <div id="goalFilters" class="filter__opts"></div>
+            </fieldset>
+
+            <fieldset class="filter">
+              <legend>Precio máximo</legend>
+              <input type="range" id="priceRange" min="30000" max="400000" step="10000" value="400000" />
+              <output id="priceOut" for="priceRange">$400.000</output>
+            </fieldset>
+
+            <label class="switch">
+              <input type="checkbox" id="onlyDeals" />
+              <span class="switch__ui"></span>
+              Solo productos en oferta
+            </label>
+
+            <div class="filters__foot">
+              <button class="btn btn--ghost btn--sm" id="clearFilters">Limpiar</button>
+              <button class="btn btn--primary btn--sm filters__apply" id="applyFilters">Ver resultados</button>
+            </div>
+          </aside>
+
+          <div class="catalog__main">
+            <p class="results" id="resultsInfo" aria-live="polite"></p>
+            <div class="products" id="productsGrid"></div>
+            <div class="empty" id="emptyState" hidden>
+              <p>No encontramos productos con esos filtros.</p>
+              <button class="btn btn--ghost btn--sm" id="emptyClear">Limpiar filtros</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Por qué -->
+    <section class="section why" id="por-que">
+      <div class="container why__grid">
+        <article class="why__card reveal">
+          <div class="why__icon">✔</div>
+          <h3>100% originales</h3>
+          <p>Trabajamos con distribuidores autorizados. Revisa sellos y lotes en cada producto.</p>
+        </article>
+        <article class="why__card reveal">
+          <div class="why__icon">🚚</div>
+          <h3>Entregas rápidas</h3>
+          <p>Envíos en Medellín y el Valle de Aburrá. Consulta tiempos y costos para otras ciudades.</p>
+        </article>
+        <article class="why__card reveal">
+          <div class="why__icon">💬</div>
+          <h3>Asesoría personalizada</h3>
+          <p>Te ayudamos a elegir según tu objetivo, tu entrenamiento y tu presupuesto.</p>
+        </article>
+        <article class="why__card reveal">
+          <div class="why__icon">💳</div>
+          <h3>Pagos fáciles</h3>
+          <p>Transferencia, Nequi, Daviplata o contra entrega según la zona.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Calculadora de proteína -->
+    <section class="section calc">
+      <div class="container calc__inner reveal">
+        <div>
+          <span class="eyebrow eyebrow--light">Herramienta</span>
+          <h2>¿Cuánta proteína necesitas?</h2>
+          <p>Un cálculo orientativo según tu peso y nivel de actividad. Para un plan a tu medida, consulta a un profesional de la salud.</p>
+        </div>
+        <form class="calc__form" id="calcForm">
+          <label>Peso (kg)
+            <input type="number" id="calcWeight" min="35" max="200" value="70" required />
+          </label>
+          <label>Actividad
+            <select id="calcActivity">
+              <option value="1.2">Ligera (1–2 días/semana)</option>
+              <option value="1.6" selected>Moderada (3–4 días/semana)</option>
+              <option value="2.0">Intensa (5+ días/semana)</option>
+            </select>
+          </label>
+          <div class="calc__result" aria-live="polite">
+            <b id="calcResult">112 g</b><span>de proteína al día, aprox.</span>
+            <small id="calcScoops">≈ 2 servicios de proteína + tu alimentación</small>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <header class="section__head reveal">
+          <span class="eyebrow">Resolvemos tus dudas</span>
+          <h2>Preguntas frecuentes</h2>
+        </header>
+        <div class="faq__list">
+          <details class="reveal"><summary>¿Cómo hago un pedido?</summary><p>Agrega los productos al carrito y presiona “Pedir por WhatsApp”. Te llega el resumen listo para enviar y confirmamos disponibilidad, envío y pago.</p></details>
+          <details class="reveal"><summary>¿Las ofertas incluyen envío?</summary><p>No. Las ofertas de la semana no incluyen envío; el valor depende de tu zona y lo confirmamos antes de despachar.</p></details>
+          <details class="reveal"><summary>¿Cómo sé que los productos son originales?</summary><p>Todos los productos vienen sellados, con lote y fecha de vencimiento visibles. Puedes pedirnos fotos antes de comprar.</p></details>
+          <details class="reveal"><summary>¿Hacen envíos fuera de Medellín?</summary><p>Sí, enviamos a otras ciudades de Colombia por transportadora. Escríbenos para cotizar.</p></details>
+          <details class="reveal"><summary>¿Qué medios de pago aceptan?</summary><p>Transferencia bancaria, Nequi, Daviplata y pago contra entrega en zonas habilitadas.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter / Instagram -->
+    <section class="section cta" id="contacto">
+      <div class="container cta__inner reveal">
+        <div>
+          <h2>Entérate primero de las ofertas</h2>
+          <p>Síguenos en Instagram o escríbenos por WhatsApp: cada semana publicamos nuevas promociones.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--light" href="https://www.instagram.com/suplementosmede1" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            @suplementosmede1
+          </a>
+          <a class="btn btn--outline-light js-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo logo--light" aria-label="Suplementos Medellín">
+          <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 43 13v22L24 46 5 35V13z" fill="#2f6bff"/><path d="M12 32 20 18l5 8 4-6 7 12z" fill="#fff"/><circle cx="31" cy="14" r="3" fill="#bcd4ff"/></svg>
+          <span class="logo__text"><strong>SUPLEMENTOS</strong><span>MEDELLÍN</span></span>
+        </a>
+        <p class="footer__note">Suplementos deportivos originales en Medellín. Este producto no es un medicamento y no reemplaza una alimentación balanceada.</p>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#objetivos">Objetivos</a>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#" class="js-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.sic.gov.co" target="_blank" rel="noopener">SIC</a>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <a href="https://www.instagram.com/suplementosmede1" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Suplementos Medellín. Todos los derechos reservados.</span>
+      <span>*Tiempos de entrega sujetos a zona y disponibilidad.</span>
+    </div>
+  </footer>
+
+  <!-- Barra inferior móvil -->
+  <nav class="bottom-bar" aria-label="Accesos rápidos">
+    <a href="#inicio"><span>⌂</span>Inicio</a>
+    <a href="#ofertas"><span>%</span>Ofertas</a>
+    <a href="#catalogo"><span>▦</span>Catálogo</a>
+    <button type="button" id="bottomCart"><span>🛒</span>Carrito <b id="bottomCount">0</b></button>
+  </nav>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float js-wa" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <!-- Carrito -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>Tu carrito</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="drawer__total"><span>Subtotal</span><b id="cartTotal">$0</b></div>
+      <p class="drawer__note">El envío se calcula al confirmar tu pedido.</p>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Pedir por WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Vista rápida -->
+  <dialog class="modal" id="quickView" aria-labelledby="qvTitle">
+    <button class="icon-btn modal__close" id="qvClose" aria-label="Cerrar">✕</button>
+    <div class="modal__body" id="qvBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
