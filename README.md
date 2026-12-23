@@ -35,7 +35,7 @@ Todo se edita en `js/products.js`:
 - **WhatsApp:** el número está en `whatsapp: "573012837129"` (con el indicativo 57, sin `+` ni espacios).
 - **Fin de las ofertas:** pon una fecha en `offersEnd` (por ejemplo `"2026-12-21T23:59:00-05:00"`). Si está vacío, cuenta hasta el domingo a las 11:59 p. m.
 - **Ofertas:** marca un producto con `offer: true` (y si quieres `offerNote: "No incluye envío"`). Con al menos una oferta aparecen la sección "Ofertas de la semana", la cuenta regresiva y los enlaces a ofertas; sin ofertas se ocultan solos. Las fotos de las ofertas de diciembre siguen en `assets/img/` por si las quieres reutilizar.
-- **Catálogo:** hoy tiene **8 productos sintéticos de prueba** (`demo: true`): las marcas y los precios son inventados. Reemplázalos por los reales.
+- **Catálogo:** hoy tiene 6 combos (fotos y precios enviados por la tienda) y 2 productos MuscleTech con precio de prueba (`demo: true`). Las fotos de los combos tienen etiquetas de precio y vienen de otra tienda: reemplázalas por fotos propias o con permiso antes de publicar.
 - **Categorías:** solo se muestran las que tienen productos.
 - **Precio anterior:** usa `compareAt` para mostrar el precio tachado y el % de descuento.
 

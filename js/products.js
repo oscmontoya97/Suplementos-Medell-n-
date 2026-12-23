@@ -1,10 +1,9 @@
 /*
  * Catálogo de Suplementos Medellín
  * ---------------------------------------------------------------
- * - Los 8 productos actuales son DE PRUEBA y todos sus precios son inventados.
- *   Nitro Tech Whey Gold y Creatina Platinum (MuscleTech) son productos reales,
- *   con fotos recortadas de las ofertas de diciembre; los otros 6 tienen
- *   marcas inventadas (Andes Nutrition, Volt Labs, Prime Core).
+ * - Catálogo actual: 6 combos con los precios que envió la tienda y 2
+ *   productos MuscleTech (Nitro Tech Whey Gold y Creatina Platinum) con
+ *   precio de prueba (`demo: true`).
  * - Ofertas: agrega `offer: true` (y opcionalmente `offerNote`) a un
  *   producto para que aparezca la sección "Ofertas de la semana" con su
  *   cuenta regresiva. Sin ofertas, esa sección se oculta sola.
@@ -43,7 +42,81 @@ window.GOALS = [
 ];
 
 window.PRODUCTS = [
-  // ---------------- PRODUCTOS SINTÉTICOS DE PRUEBA (reemplazar) ----------------
+  // ---------------- COMBOS ----------------
+  {
+    id: "combo-creatine120-goldstandard-whey",
+    name: "Combo Creatine 120 serv + Gold Standard 100% Whey 10 serv",
+    brand: "Optimum Nutrition",
+    category: "combos",
+    goals: ["musculo", "recuperacion"],
+    price: 250000,
+    flavor: "Varios",
+    size: "120 serv + 10 serv",
+    image: "assets/img/combo-creatine120-goldstandard-whey.jpg",
+    desc: "Creatina micronizada Optimum Nutrition de 120 servicios y proteína Gold Standard 100% Whey de 10 servicios.",
+  },
+  {
+    id: "combo-carnivor-mass-creatine-animal-pak",
+    name: "Combo Carnivor Mass 10 lb + Creatine Optimum 60 serv + Animal Pak",
+    brand: "MuscleMeds",
+    category: "combos",
+    goals: ["peso", "musculo"],
+    price: 552000,
+    flavor: "Varios",
+    size: "10 lb + 60 serv + Pak",
+    image: "assets/img/combo-carnivor-mass-creatine-animal-pak.jpg",
+    desc: "Ganador de peso Carnivor Mass de 10 lb, creatina Optimum Nutrition de 60 servicios y el multivitamínico Animal Pak.",
+  },
+  {
+    id: "combo-carnivor-creatine-hydroxycut-c4",
+    name: "Combo Carnivor 4 lb + Creatine Optimum 60 serv + Hydroxycut 60 gomas + C4 Ultimate 12 serv",
+    brand: "MuscleMeds",
+    category: "combos",
+    goals: ["musculo", "energia"],
+    price: 434000,
+    flavor: "Varios",
+    size: "4 lb + 60 serv + 60 gomas + 12 serv",
+    image: "assets/img/combo-carnivor-creatine-hydroxycut-c4.jpg",
+    desc: "Proteína aislada de res Carnivor de 4 lb, creatina Optimum Nutrition de 60 servicios, Hydroxycut Hardcore Ultra Shred en gomas y el pre-entreno C4 Ultimate.",
+  },
+  {
+    id: "combo-gold-standard-amino-energy-no-xplode",
+    name: "Combo Gold Standard 5 lb + Amino Energy 30 serv + NO Xplode 30 serv + obsequios",
+    brand: "Optimum Nutrition",
+    category: "combos",
+    goals: ["musculo", "energia", "recuperacion"],
+    price: 600000,
+    flavor: "Varios",
+    size: "5 lb + 30 serv + 30 serv",
+    image: "assets/img/combo-gold-standard-amino-energy-no-xplode.jpg",
+    desc: "Proteína Gold Standard 100% Whey de 5 lb, Amino Energy de 30 servicios, el pre-entreno NO Xplode de 30 servicios y obsequios.",
+  },
+  {
+    id: "combo-gold-standard-isolate-creatine",
+    name: "Combo Gold Standard Isolate 5 lb + Creatine Optimum 60 serv",
+    brand: "Optimum Nutrition",
+    category: "combos",
+    goals: ["musculo", "recuperacion"],
+    price: 580000,
+    flavor: "Varios",
+    size: "5 lb + 60 serv",
+    image: "assets/img/combo-gold-standard-isolate-creatine.jpg",
+    desc: "Proteína aislada Gold Standard 100% Isolate de 5 lb y creatina micronizada Optimum Nutrition de 60 servicios.",
+  },
+  {
+    id: "combo-gold-standard-isolate-amino-energy",
+    name: "Combo Gold Standard 100% Isolate 5 lb + Amino Energy 30 serv",
+    brand: "Optimum Nutrition",
+    category: "combos",
+    goals: ["musculo", "energia", "recuperacion"],
+    price: 590000,
+    flavor: "Varios",
+    size: "5 lb + 30 serv",
+    image: "assets/img/combo-gold-standard-isolate-amino-energy.jpg",
+    desc: "Proteína aislada Gold Standard 100% Isolate de 5 lb y Amino Energy de 30 servicios para energía y recuperación.",
+  },
+
+  // ---------------- PRODUCTOS MUSCLETECH (precio de prueba) ----------------
   {
     id: "nitrotech-whey-gold-2lb",
     name: "Nitro Tech Whey Gold 2 lb",
@@ -59,19 +132,6 @@ window.PRODUCTS = [
     demo: true,
   },
   {
-    id: "iso-volt-2lb",
-    name: "Iso Volt Aislada 2 lb",
-    brand: "Volt Labs",
-    category: "proteinas",
-    goals: ["musculo", "recuperacion"],
-    price: 209000,
-    flavor: "Vainilla",
-    size: "2 lb",
-    tone: "#2f6bff",
-    desc: "Proteína aislada de rápida absorción, baja en grasa y en azúcar.",
-    demo: true,
-  },
-  {
     id: "creatina-platinum-60",
     name: "Creatina Platinum 60 servicios",
     brand: "MuscleTech",
@@ -83,71 +143,6 @@ window.PRODUCTS = [
     image: "assets/img/producto-creatina-platinum.jpg",
     tone: "#1b1f2a",
     desc: "Creatina monohidratada micronizada y ultra pura: 5 g por servicio para fuerza, tamaño y recuperación.",
-    demo: true,
-  },
-  {
-    id: "pre-rayo-30",
-    name: "Pre Rayo 30 servicios",
-    brand: "Volt Labs",
-    category: "pre-entrenos",
-    goals: ["energia"],
-    price: 129000,
-    flavor: "Limón",
-    size: "30 servicios",
-    tone: "#0ea5e9",
-    desc: "Pre-entreno con cafeína, beta-alanina y citrulina para enfoque y bombeo.",
-    demo: true,
-  },
-  {
-    id: "mass-andes-6lb",
-    name: "Mass Andes 6 lb",
-    brand: "Andes Nutrition",
-    category: "ganadores",
-    goals: ["peso", "musculo"],
-    price: 189000,
-    flavor: "Fresa",
-    size: "6 lb",
-    tone: "#b91c1c",
-    desc: "Ganador de peso con carbohidratos complejos y 50 g de proteína por servicio.",
-    demo: true,
-  },
-  {
-    id: "bcaa-recovery-30",
-    name: "BCAA Recovery 30 servicios",
-    brand: "Prime Core",
-    category: "aminoacidos",
-    goals: ["recuperacion"],
-    price: 89000,
-    flavor: "Maracuyá",
-    size: "30 servicios",
-    tone: "#f97316",
-    desc: "Aminoácidos 2:1:1 con electrolitos para hidratarte y recuperarte.",
-    demo: true,
-  },
-  {
-    id: "omega-3-120",
-    name: "Omega 3 120 cápsulas",
-    brand: "Prime Core",
-    category: "vitaminas",
-    goals: ["bienestar"],
-    price: 65000,
-    flavor: "—",
-    size: "120 cápsulas",
-    tone: "#ca8a04",
-    desc: "Aceite de pescado con EPA y DHA para el corazón y las articulaciones.",
-    demo: true,
-  },
-  {
-    id: "multi-activo-90",
-    name: "Multi Activo 90 tabletas",
-    brand: "Andes Nutrition",
-    category: "vitaminas",
-    goals: ["bienestar"],
-    price: 79000,
-    flavor: "—",
-    size: "90 tabletas",
-    tone: "#0f766e",
-    desc: "Multivitamínico y minerales para personas que entrenan.",
     demo: true,
   },
 ];
