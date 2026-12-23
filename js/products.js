@@ -1,8 +1,10 @@
 /*
  * Catálogo de Suplementos Medellín
  * ---------------------------------------------------------------
- * - Los 8 productos actuales son SINTÉTICOS, para probar el sitio:
- *   las marcas y los precios son inventados. Reemplázalos por los reales.
+ * - Los 8 productos actuales son DE PRUEBA y todos sus precios son inventados.
+ *   Nitro Tech Whey Gold y Creatina Platinum (MuscleTech) son productos reales,
+ *   con fotos recortadas de las ofertas de diciembre; los otros 6 tienen
+ *   marcas inventadas (Andes Nutrition, Volt Labs, Prime Core).
  * - Ofertas: agrega `offer: true` (y opcionalmente `offerNote`) a un
  *   producto para que aparezca la sección "Ofertas de la semana" con su
  *   cuenta regresiva. Sin ofertas, esa sección se oculta sola.
@@ -43,16 +45,17 @@ window.GOALS = [
 window.PRODUCTS = [
   // ---------------- PRODUCTOS SINTÉTICOS DE PRUEBA (reemplazar) ----------------
   {
-    id: "whey-andes-2lb",
-    name: "Whey Andes 2 lb",
-    brand: "Andes Nutrition",
+    id: "nitrotech-whey-gold-2lb",
+    name: "Nitro Tech Whey Gold 2 lb",
+    brand: "MuscleTech",
     category: "proteinas",
     goals: ["musculo", "recuperacion"],
-    price: 159000,
-    flavor: "Chocolate",
+    price: 199000, // precio de prueba
+    flavor: "Double rich chocolate",
     size: "2 lb",
-    tone: "#8a5a2b",
-    desc: "Proteína de suero con 24 g de proteína por servicio. Fácil de mezclar y de buen sabor.",
+    image: "assets/img/producto-nitrotech-whey-gold-2lb.jpg",
+    tone: "#c9a227",
+    desc: "Proteína de suero gourmet con 24 g de proteína y 5,4 g de BCAAs por servicio.",
     demo: true,
   },
   {
@@ -69,16 +72,17 @@ window.PRODUCTS = [
     demo: true,
   },
   {
-    id: "creatina-pura-300",
-    name: "Creatina Pura 300 g",
-    brand: "Prime Core",
+    id: "creatina-platinum-60",
+    name: "Creatina Platinum 60 servicios",
+    brand: "MuscleTech",
     category: "creatinas",
     goals: ["musculo", "energia"],
-    price: 99000,
-    flavor: "Sin sabor",
-    size: "300 g",
-    tone: "#1e3a8a",
-    desc: "Creatina monohidratada micronizada: 5 g por servicio, 60 servicios.",
+    price: 119000, // precio de prueba (era el de la oferta de diciembre)
+    flavor: "Red berry",
+    size: "60 servicios",
+    image: "assets/img/producto-creatina-platinum.jpg",
+    tone: "#1b1f2a",
+    desc: "Creatina monohidratada micronizada y ultra pura: 5 g por servicio para fuerza, tamaño y recuperación.",
     demo: true,
   },
   {
