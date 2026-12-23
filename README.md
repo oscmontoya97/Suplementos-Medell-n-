@@ -32,7 +32,7 @@ assets/img/           Imágenes (ofertas de la semana, favicon)
 
 Todo se edita en `js/products.js`:
 
-- **WhatsApp:** cambia `whatsapp: "573000000000"` por el número real (con 57, sin `+` ni espacios). ⚠️ Hoy es un número provisional.
+- **WhatsApp:** el número está en `whatsapp: "573012837129"` (con el indicativo 57, sin `+` ni espacios).
 - **Fin de las ofertas:** pon una fecha en `offersEnd` (por ejemplo `"2026-12-21T23:59:00-05:00"`). Si está vacío, cuenta hasta el domingo a las 11:59 p. m.
 - **Ofertas:** productos con `offer: true`. Agrega la foto en `assets/img/` y ponla en `image`.
 - **Catálogo:** los productos marcados con `demo: true` son **de ejemplo** (nombres y precios de referencia). Reemplázalos por los reales.

@@ -11,8 +11,7 @@
 
 window.STORE = {
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
-  // PROVISIONAL: reemplazar por el número real de la tienda.
-  whatsapp: "573000000000",
+  whatsapp: "573012837129",
 
   // Fecha y hora (hora de Colombia) en que terminan las ofertas de la semana.
   // Si se deja vacío, la cuenta regresiva apunta al próximo domingo a las 11:59 p. m.
