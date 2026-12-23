@@ -34,10 +34,11 @@ Todo se edita en `js/products.js`:
 
 - **WhatsApp:** el número está en `whatsapp: "573012837129"` (con el indicativo 57, sin `+` ni espacios).
 - **Fin de las ofertas:** pon una fecha en `offersEnd` (por ejemplo `"2026-12-21T23:59:00-05:00"`). Si está vacío, cuenta hasta el domingo a las 11:59 p. m.
-- **Ofertas:** productos con `offer: true`. Agrega la foto en `assets/img/` y ponla en `image`.
-- **Catálogo:** los productos marcados con `demo: true` son **de ejemplo** (nombres y precios de referencia). Reemplázalos por los reales.
+- **Ofertas:** marca un producto con `offer: true` (y si quieres `offerNote: "No incluye envío"`). Con al menos una oferta aparecen la sección "Ofertas de la semana", la cuenta regresiva y los enlaces a ofertas; sin ofertas se ocultan solos. Las fotos de las ofertas de diciembre siguen en `assets/img/` por si las quieres reutilizar.
+- **Catálogo:** hoy tiene **8 productos sintéticos de prueba** (`demo: true`): las marcas y los precios son inventados. Reemplázalos por los reales.
+- **Categorías:** solo se muestran las que tienen productos.
 - **Precio anterior:** usa `compareAt` para mostrar el precio tachado y el % de descuento.
 
 ## Logo
 
-El logo actual es **provisional** (hexágono con montañas + logotipo tipográfico). Para usar el logo oficial, guarda la imagen en `assets/img/logo.png` y reemplaza los `<svg class="logo__mark">` de `index.html` por `<img src="assets/img/logo.png" alt="Suplementos Medellín" class="logo__mark">`.
+El logo oficial está en `assets/img/logo.png` (fondo transparente) y `assets/img/logo-sm.png` (versión liviana para el encabezado y el pie de página). El original con fondo negro está en `assets/img/logo-fondo-negro.png`. Como el logo es plateado y azul, el encabezado es oscuro para que se lea bien.
