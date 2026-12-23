@@ -53,6 +53,16 @@
     toast._t = setTimeout(() => t.classList.remove("is-show"), 2200);
   }
 
+  /* ---------------- Ofertas activas o no ---------------- */
+  // Si no hay productos con `offer: true`, se ocultan la sección de ofertas,
+  // la cuenta regresiva y los enlaces a ofertas. Al volver a marcar un producto
+  // como oferta, todo reaparece solo.
+  const offers = PRODUCTS.filter((p) => p.offer);
+  const hasOffers = offers.length > 0;
+  const hasDeals = PRODUCTS.some((p) => p.offer || discount(p));
+  $$(hasOffers ? "[data-no-offers]" : "[data-offers-only]").forEach((el) => el.remove());
+  if (!hasDeals) $$("[data-deals-only]").forEach((el) => el.remove());
+
   // Barra superior: duplicar mensajes para un desplazamiento continuo
   const track = $(".topbar__track");
   track.insertAdjacentHTML("beforeend", track.innerHTML.replace(/<span>/g, '<span aria-hidden="true">'));
@@ -95,7 +105,7 @@
     const end = Date.UTC(col.getUTCFullYear(), col.getUTCMonth(), col.getUTCDate() + daysToSunday, 23, 59, 59);
     return new Date(end + 5 * 3600e3);
   }
-  const endAt = offersEnd();
+  const endAt = hasOffers ? offersEnd() : null;
   const units = { d: 86400, h: 3600, m: 60, s: 1 };
   function tick() {
     let left = Math.max(0, Math.floor((endAt - Date.now()) / 1000));
@@ -107,12 +117,13 @@
     $$("#countdown [data-unit]").forEach((b) => (b.textContent = String(parts[b.dataset.unit]).padStart(2, "0")));
     $("#heroCountdown").textContent = parts.d > 0 ? `${parts.d}d ${parts.h}h` : `${parts.h}h ${parts.m}m ${parts.s}s`;
   }
-  tick();
-  setInterval(tick, 1000);
+  if (hasOffers) {
+    tick();
+    setInterval(tick, 1000);
+  }
 
   /* ---------------- Ofertas ---------------- */
-  const offers = PRODUCTS.filter((p) => p.offer);
-  $("#offersGrid").innerHTML = offers
+  if (hasOffers) $("#offersGrid").innerHTML = offers
     .map(
       (p, i) => `
     <article class="offer reveal" style="--d:${i * 120}ms">
@@ -166,7 +177,8 @@
   state.maxPrice = maxP;
   $("#priceOut").textContent = fmt(maxP);
 
-  $("#categoryChips").innerHTML = CATEGORIES.map(
+  // Solo se muestran las categorías que tienen productos
+  $("#categoryChips").innerHTML = CATEGORIES.filter((c) => c.id === "todos" || PRODUCTS.some((p) => p.category === c.id)).map(
     (c) =>
       `<button class="chip${c.id === "todos" ? " is-active" : ""}" role="tab" aria-selected="${c.id === "todos"}" data-cat="${c.id}">${esc(c.label)}<span>${
         c.id === "todos" ? PRODUCTS.length : PRODUCTS.filter((p) => p.category === c.id).length
@@ -366,7 +378,10 @@
     $("#bottomCount").textContent = count;
     $("#cartCount").classList.toggle("is-empty", count === 0);
     $("#cartTotal").textContent = fmt(total);
-    $("#checkoutBtn").disabled = count === 0;
+    const co = $("#checkoutBtn");
+    co.href = checkoutLink();
+    co.classList.toggle("is-disabled", count === 0);
+    co.setAttribute("aria-disabled", String(count === 0));
     $("#cartItems").innerHTML = ids.length
       ? ids
           .map((id) => {
@@ -444,13 +459,17 @@
     renderCart();
   });
 
-  $("#checkoutBtn").addEventListener("click", () => {
+  // El botón es un enlace normal: su dirección se actualiza con cada cambio del carrito
+  function checkoutLink() {
     const ids = Object.keys(cart);
-    if (!ids.length) return;
+    if (!ids.length) return "#";
     const lines = ids.map((id) => `• ${cart[id]} x ${byId[id].name} (${byId[id].flavor}) = ${fmt(byId[id].price * cart[id])}`);
     const total = ids.reduce((s, id) => s + cart[id] * byId[id].price, 0);
     const msg = `¡Hola Suplementos Medellín! Quiero hacer este pedido:\n\n${lines.join("\n")}\n\nSubtotal: ${fmt(total)}\n(Entiendo que el envío se calcula aparte.)\n\nMi nombre:\nBarrio / ciudad:`;
-    window.open(waLink(msg), "_blank", "noopener");
+    return waLink(msg);
+  }
+  $("#checkoutBtn").addEventListener("click", (e) => {
+    if (!Object.keys(cart).length) e.preventDefault();
   });
 
   /* ---------------- Vista rápida ---------------- */
